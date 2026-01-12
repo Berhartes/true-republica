@@ -1,0 +1,85 @@
+# Dependencies
+node_modules/
+**/node_modules/
+.pnpm-store/
+.pnpm-home/
+
+# Build outputs
+dist/
+build/
+.next/
+**/.next/
+**/.turbo/
+coverage/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Database - IGNORE ALL
+bancoDados/
+bancodeDados/
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Cache
+*.cache
+.cache/
+**/.cache/
+packages/monitor-despesas-next/public/cache/
+packages/monitor-despesas-next/public/cache/**
+packages/a-republica-brasileira/public/cache/
+packages/a-republica-brasileira/public/cache/**
+
+# Python
+venv/
+.venv/
+packages/etlpython/venv/
+packages/etlpython/.venv/
+pyvenv.cfg
+__pycache__/
+**/*.pyc
+
+# Misc
+.DS_Store
+ranking_*.html
+
+# Documentation (internal/obsolete)
+docs/
+
+# Test outputs
+test-cache-output/
+
+# SSL Certificates (local development)
+packages/monitor-despesas-next/certificates/
+*.pem
+
+# IDE and Agent directories
+.trae/
+.kiro/
+.github/
+.husky/
+.vscode/
+
+# Project config files (not needed in repo)
+.editorconfig
+.eslintignore
+.lintstagedrc.json
+.prettierignore
+.prettierrc.json
+copilot-cli-wrapper.js
+prepare-deploy.sh
+validate-data-structure.mjs
+build_frontend.log
+CHANGELOG.md
